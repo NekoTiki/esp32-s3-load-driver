@@ -1,0 +1,10 @@
+*-backups/
+*.lck
+_autosave-*
+fp-info-cache
+*.kicad_prl
+.history/
+.kicad-mcp/
+output/
+*.bak
+*.stackdump
